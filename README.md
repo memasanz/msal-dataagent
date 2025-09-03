@@ -205,3 +205,5 @@ If you encounter issues:
 ---
 
 **Happy coding! 🚀**
+
+*Notes:https://github.com/Azure-Samples/ms-identity-ciam-javascript-tutorial/tree/main/1-Authentication/1-sign-in-react
